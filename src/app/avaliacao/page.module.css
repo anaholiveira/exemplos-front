@@ -1,0 +1,43 @@
+.h1{
+    font-size: 35px;
+    color: white;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.table {
+    background-color: white;
+    width: 70vw;
+    border-collapse: collapse;
+    margin: auto;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 10px bisque;
+}
+
+.thead{
+    background-color: bisque;
+}
+
+.th {
+    text-align: left;
+    padding: 10px;
+}
+
+.td{
+    border: 1px solid bisque;
+    padding: 10px;
+}
+
+.tr{
+    border: 1px solid bisque;
+}
+
+.table .tr:nth-child(even){
+    background-color: rgb(252, 242, 230);
+}
+
+.table .tr:hover{
+    background-color: cornsilk;
+    transition: background-color 0.2 ease;
+    cursor: pointer;
+}

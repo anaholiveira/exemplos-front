@@ -30,6 +30,9 @@ export default function Header() {
                         <Link className={styles.links} href='/'>Home</Link>
                     </li>
                     <li className={styles.gradient}>
+                        <Link className={styles.links} href="/avaliacao">Testes</Link>
+                    </li>
+                    <li className={styles.gradient}>
                         <Link className={styles.links} href="/listas">Listas</Link>
                     </li>
                     <li className={styles.gradient}>
@@ -37,6 +40,9 @@ export default function Header() {
                     </li>
                     <li className={styles.gradient}>
                         <Link className={styles.links} href="/filtro">Filter</Link>
+                    </li>
+                    <li className={styles.gradient}>
+                        <Link className={styles.links} href="/state">State</Link>
                     </li>
                     <li className={styles.gradient}>
                         <Link className={styles.links} href="/efeitos">Efeitos</Link>
